@@ -4,7 +4,7 @@ Welcome to the S4D Marketplace Wiki!
 
 This wiki is about _every_ source-coding documentation about the Marketplace Frontend _(different from user documentation)_
 
-## Marketplace﹣Frontend
+___
 
 - ### Model _(in development)_
 
