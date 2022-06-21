@@ -6,6 +6,6 @@ This wiki is about _every_ source-coding documentation about the Marketplace Fro
 
 ***
 
-- ### [Model](https://github.com/scratch-for-discord/Marketplace-Frontend/wiki/model) _(in development)_
+- ### [Model](https://github.com/scratch-for-discord/Marketplace-Frontend/wiki/Model) _(in development)_
 
 - ### [To-Do List](https://github.com/orgs/scratch-for-discord/projects/5)
