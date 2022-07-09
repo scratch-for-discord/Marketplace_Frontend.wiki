@@ -90,7 +90,7 @@ An active strike is a strike that is accounted in strike points system.
 - **Medium** : 2
 - **High** : 3
 - **Extreme** : Instant Ban
-**Recidivism** : +1 from the previous same reason strike given
+- **Recidivism** : +1 from the previous same reason strike given
 
 ### Penalty
 
