@@ -1,5 +1,11 @@
 <!-- # S4D︱Marketplace - Frontend︱Model -->
 
+_Due to the recent functioning change with GitHub-Managed Projects, this model could be deprecated_
+
+## Marketplace Projects
+
+Stored and Managed in GitHub (using PR, and custom checks)
+
 ## Content Category
 
 - **Toolbox Category (blocks)**
